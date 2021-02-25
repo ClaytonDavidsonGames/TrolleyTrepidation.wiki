@@ -11,8 +11,8 @@ After spending time planning our initial idea, I spent some time setting up our 
 To become familiar with Unity, the game engine we will use for the project, I spent a lot of time this week doing Unity tutorials. I have been working my way through the Unit tutorials from Unity's website, teaching myself the fundamentals of Unity game development in preparation for next week.
 ### Asset Creation
 Later on in the week I started designing our main character. After some initial designs of the player's head we decided not to make a human player but to have a robot player instead. I spent the rest of the day modelling the head of our player using blender.
-<img src="/Images/ClaytonDavidson/Week1/RobotHeadFront.png" alt="Front of robot head">
-<img src="/Images/ClaytonDavidson/Week1/RobotHeadBack.png" alt="Back of robot head">
+[[/Images/ClaytonDavidson/Week1/RobotHeadFront.png|Front of robot head]]
+[[/Images/ClaytonDavidson/Week1/RobotHeadBack.png|Back of robot head]]
 ### Issues
 Over this week I did not encounter any problems that inhibited my progress.
 ### Next Week
