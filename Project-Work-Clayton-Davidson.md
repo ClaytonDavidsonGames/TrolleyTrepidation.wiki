@@ -6,7 +6,7 @@ The following page shows and describes all of the work that I have put into our 
 I spent most of this week helping plan the initial concept of our game Trolley Trepidation. We went over our main ideas for the game and added them to the following design document.
 "Link to design page in wiki"
 We discussed the sort of gameplay we wanted in the game. Our main idea was that the player would be able to move around the map, collecting and returning trolleys for the supermarket. To make the game a fun experience for the player, we decided to add a drifting mechanic to the trolleys allowing the player to slide around the carpark. The player will also have to deal with problematic events as well as managing the trolley collection.
-After spending time planning our initial idea, I spent some time setting up our project repository. At this point we had no name for our game. Blake suggested trolley panic, which I then improved to Trolley Trepidation. 
+After spending time planning our initial idea, I spent some time setting up our project repository. At this point we had no name for our game. Blake suggested trolley panic, which I then improved to Trolley Trepidation. During my progress through Unity tutorials we found a [Project Design Document](Files/ProjectDesignTrolleyTrepidation.docx "Project Design for Trolley Trepidation") and decided to use that as well to help us plan.
 ### Tutorials
 To become familiar with Unity, the game engine we will use for the project, I spent a lot of time this week doing Unity tutorials. I have been working my way through the Unit tutorials from Unity's website, teaching myself the fundamentals of Unity game development in preparation for next week.
 ### Asset Creation
