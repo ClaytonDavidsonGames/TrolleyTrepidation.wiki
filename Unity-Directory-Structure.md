@@ -1,18 +1,18 @@
 .  
 +-- _config.yml  
 +-- _drafts  
-|   +-- begin-with-the-crazy-ideas.textile  
-|   +-- on-simplicity-in-technology.markdown  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- begin-with-the-crazy-ideas.textile  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- on-simplicity-in-technology.markdown  
 +-- _includes  
-|   +-- footer.html  
-|   +-- header.html  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- footer.html  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- header.html  
 +-- _layouts  
-|   +-- default.html  
-|   +-- post.html  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- default.html  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- post.html  
 +-- _posts  
-|   +-- 2007-10-29-why-every-programmer-should-play-nethack.textile  
-|   +-- 2009-04-26-barcamp-boston-4-roundup.textile  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- 2007-10-29-why-every-programmer-should-play-nethack.textile  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- 2009-04-26-barcamp-boston-4-roundup.textile  
 +-- _data  
-|   +-- members.yml  
+|&nbsp;&nbsp;&nbsp;&nbsp;+-- members.yml  
 +-- _site  
 +-- index.html  
