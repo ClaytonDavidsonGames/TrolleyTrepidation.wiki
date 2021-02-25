@@ -1,7 +1,7 @@
 .  
 +-- _config.yml  
 +-- _drafts  
-|&nbsp;&nbsp;&nbsp;&nbsp;+-- begin-with-the-crazy-ideas.textile  
+|    +-- begin-with-the-crazy-ideas.textile  
 |&nbsp;&nbsp;&nbsp;&nbsp;+-- on-simplicity-in-technology.markdown  
 +-- _includes  
 |&nbsp;&nbsp;&nbsp;&nbsp;+-- footer.html  
