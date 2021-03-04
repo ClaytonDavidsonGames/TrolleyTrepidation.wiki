@@ -5,7 +5,7 @@
 2. RENAME your object to something meaningful. There's nothing worse than an asset folder full of Cube, Cube.001, Cube.002. 
 3. DELETE all of the objects in the world that are not relevant to the mesh. E.G. DELETE the CAMERA, and DELETE the SUN. The only object in the scene on export should be your asset. 
 4. MOVE the ORIGIN to the lowest point on the model. This will make object spawning a lot easier because we can spawn the object slightly above the ground if we always know the base of an object. 
-5. Make sure that all of the sub-objects that make up your 3D mesh are physically connected, not just visually connected. Once all of the sub-object 
+5. Make sure that all of the sub-objects that make up your 3D mesh are physically connected, not just visually connected.
 6. REMOVE any redundant faces, edges, or vertices because every little bit counts when rendering a large quantity of objects. Make sure to delete faces that are inside the mesh and not visible. 
 7. Once you have cleaned up your mesh, make and apply the materials. 
 8. RENAME the materials to something meaningful. These materials will end up in the asset folder, so please rename them. 
