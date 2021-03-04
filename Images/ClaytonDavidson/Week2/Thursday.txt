@@ -1,0 +1,3 @@
+Fixed origins on robot
+Fixed scale on robot 8m - 2m (more accurate)
+Tutorials learning how to rig and animate in blender
