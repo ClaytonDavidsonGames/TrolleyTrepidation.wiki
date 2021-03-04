@@ -14,7 +14,7 @@ After setting up your materials, your model is now ready to export.
 For an animated mesh follow the rules above with the exception that you may have multiple objects that are connected via parent child relationships. You will also have an armature. To set the origin of multiple objects you might have to create an empty object and parent all of the other objects to this. By doing this you can set the origin of the empty parent object and this will be the origin for the entire model.
 ## Blender To Unity Export Import
 ### Static Mesh
-Static mesh export settings are default except only select the Mesh option for Object Types. If you have a justified reason to have an empty object (see Animated Mesh guidelines) then select the Empty option as well by shift clicking.
+Use the default settings for a static mesh except for Object Type. Set Object Type to be just Mesh. If you have a justified reason to have an empty object (see Animated Mesh guidelines) then select the Empty option as well by shift clicking.
 ### Animated Mesh
 Use the following export settings:
 <br>
