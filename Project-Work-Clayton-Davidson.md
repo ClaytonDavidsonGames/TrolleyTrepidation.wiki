@@ -58,5 +58,5 @@ I also moved the origin to the robot's feet realizing that this would make spawn
 ### Wiki
 I decided to put some time into our wiki. A large part of this project is maintainability. Looking ahead to the possibility of new management of this project, I want to put myself in their shoes. I would want comprehensive planning, documentation, workflows, coding practices, commenting, directory structure and file management setup, so that I could just dive in. Today I have added code guidelines to keep the code consistent and project workflows for blender so that asset creation is consistent and every asset is named something meaningful.
 <br><br>
-[[/Images/ClaytonDavidson/Week2/CodeGuidelines.png|Our coding conventions|width = 450px]]
-[[/Images/ClaytonDavidson/Week2/ProjectWorkflows.png|Our project workflows|width = 450px]]
+[[/Images/ClaytonDavidson/Week2/CodeGuidelines.png|Our coding conventions|width = 420px]]
+[[/Images/ClaytonDavidson/Week2/ProjectWorkflows.png|Our project workflows|width = 420px]]
