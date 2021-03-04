@@ -18,3 +18,23 @@ Later on in the week I started designing our main character. After some initial 
 Over this week I did not encounter any problems that inhibited my progress.
 ### Next Week
 Over the next week I want to finish the model of the player, and learn how to animate skeletal meshes in blender so I can create his animations. My goal for next week is to complete the player asset. I also want to have completed the tutorials I am working on and start helping my teammate work on the implementation of the trolley/player vehicle system. I will also help plan each individual part of the game helping to break down our project into smaller more manageable problems.
+## Week 2
+### Asset Creation
+After finishing the player model last week, I started this week by adding materials to our robot model. I played around with glowing materials and did a test import into Unity to see how the model would look. The first set of materials that I created were far too dark after seeing them in Unity. I decided to make them lighter, and after reimporting I was happy with how the model looked.
+<br>
+[[/Images/ClaytonDavidson/Week2/MaterialsAdded.png|Robot with materials|height = 300px]]
+[[/Images/ClaytonDavidson/Week2/UnityImport.png|Robot in Unity|height = 300px]]
+### Study Via Experimentation
+I spent a good amount of time reading over the wheel <a href="https://docs.unity3d.com/Manual/class-WheelCollider.html">Collider Docs</a> that Unity has. I needed to learn about the wheel collider so that I can use it for the player's wheels, the car wheels, and the trolley wheels. A large amount of our functionality relies on the wheel collider. After looking at the docs I decided to experiment with the wheel collider by following a <a href="https://docs.unity3d.com/Manual/WheelColliderTutorial.html">Tutorial</a> on the Unity docs website. The tutorial explained how to set up a wheel collider rig for a four wheeled vehicle. It also described how to assign mesh objects to each wheel collider as wheels.
+<br>
+[[/Images/ClaytonDavidson/Week2/WheelColliderTutorialProject.png|Wheel collider tutorial project|height = 300px]]
+After successfully configuring vehicle with four wheel colliders, I went back to the docs and learnt about the friction physics that are a part of this component. Below is a diagram showing the build up of force on the tires of the vehicle until it reaches the extremum and loses traction. The asymptote is the amount of force provided by the tires after losing traction.
+<br>
+[[/Images/ClaytonDavidson/Week2/WheelFrictionCurve.png|Wheel friction curve|height = 200px]]
+By using this to get my head around the settings in the Unity editor, I started playing with the friction values to get a vehicle that drifted. After a while I found out you could vary the physics of the drift by having different values on the front wheel compared to the back wheels. Using the following settings, I was able to create a reasonably believable drifting mechanic.
+<br>
+[[/Images/ClaytonDavidson/Week2/FrontWheelCollider.png|Front wheel settings|width = 200px]]
+[[/Images/ClaytonDavidson/Week2/RearWheelCollider.png|Rear wheel settings|width = 200px]]
+The result of these settings was a car where the rear wheels would swing around the corner as the front wheels pulled forward, less traction on the rear and more on the front.
+<br>
+[[/Images/ClaytonDavidson/Week2/DriftingDemo.png|Car drifting around a cube|width = 300px]]
