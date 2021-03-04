@@ -28,13 +28,16 @@ After finishing the player model last week, I started this week by adding materi
 I spent a good amount of time reading over the wheel <a href="https://docs.unity3d.com/Manual/class-WheelCollider.html">Collider Docs</a> that Unity has. I needed to learn about the wheel collider so that I can use it for the player's wheels, the car wheels, and the trolley wheels. A large amount of our functionality relies on the wheel collider. After looking at the docs I decided to experiment with the wheel collider by following a <a href="https://docs.unity3d.com/Manual/WheelColliderTutorial.html">Tutorial</a> on the Unity docs website. The tutorial explained how to set up a rig for a four wheeled vehicle. It also described how to assign a mesh to each wheel.
 <br>
 [[/Images/ClaytonDavidson/Week2/WheelColliderTutorialProject.png|Wheel collider tutorial project|height = 300px]]
+<br>
 After successfully configuring vehicle with four wheel colliders, I went back to the docs and learnt about the friction physics that are a part of this component. Below is a diagram showing the build up of force on the tires of the vehicle until it reaches the extremum and loses traction. The asymptote is the amount of force provided by the tires after losing traction.
 <br>
 [[/Images/ClaytonDavidson/Week2/WheelFrictionCurve.png|Wheel friction curve|height = 200px]]
+<br>
 By using this to get my head around the settings in the Unity editor, I started playing with the friction values to get a vehicle that drifted. After a while I found out you could vary the physics of the drift by having different values on the front wheel compared to the back wheels. Using the following settings, I was able to create a reasonably believable drifting mechanic.
 <br>
-[[/Images/ClaytonDavidson/Week2/FrontWheelCollider.png|Front wheel settings|width = 200px]]
-[[/Images/ClaytonDavidson/Week2/RearWheelCollider.png|Rear wheel settings|width = 200px]]
-The result of these settings was a car where the rear wheels would swing around the corner as the front wheels pulled forward, less traction on the rear and more on the front.
+[[/Images/ClaytonDavidson/Week2/FrontWheelCollider.png|Front wheel settings|width = 300px]]
+[[/Images/ClaytonDavidson/Week2/RearWheelCollider.png|Rear wheel settings|width = 300px]]
 <br>
-[[/Images/ClaytonDavidson/Week2/DriftingDemo.png|Car drifting around a cube|width = 300px]]
+The result of these settings was a car where the rear wheels would swing around the corner as the front wheels pulled forward. Less traction on the rear and more on the front.
+<br>
+[[/Images/ClaytonDavidson/Week2/DriftingDemo.png|Car drifting around a cube|height = 300px]]
