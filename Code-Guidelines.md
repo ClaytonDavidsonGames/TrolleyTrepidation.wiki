@@ -27,10 +27,10 @@ if (true)
 - If a line of code is too long, e.g. (multi condition if statement), write it on multiple lines.
 ```
 if (reallyLongBooleanConditionOne
-&lt;p&gt;&& reallyLongBooleanConditionTwo&lt;/p&gt;
-&lt;p&gt;&& reallyLongBooleanConditionThree)&lt;/p&gt;
+&nbsp;&& reallyLongBooleanConditionTwo
+&nbsp;&& reallyLongBooleanConditionThree)
 {
-&lt;p&gt;// Do stuff&lt;/p&gt;
+&nbsp;// Do stuff
 }
 ```
 - Make sure functions only do ONE thing, abstraction, abstraction, abstraction.
