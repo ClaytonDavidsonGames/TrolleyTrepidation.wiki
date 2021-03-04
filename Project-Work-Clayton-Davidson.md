@@ -41,3 +41,22 @@ By using this to get my head around the settings in the Unity editor, I started 
 The result of these settings was a car where the rear wheels would swing around the corner as the front wheels pulled forward. Less traction on the rear and more on the front.
 <br><br>
 [[/Images/ClaytonDavidson/Week2/DriftingDemo.png|Car drifting around a cube|height = 400px]]
+### Asset Cleanup
+I spent some time today cleaning up the blender model for our player. I hadn't renamed a large amount of the meshes, or set them as children in the hierarchy. Having tidy naming conventions in our assets is crucial for our development of the project, but even more so for the future development of our project.
+<br><br>
+[[/Images/ClaytonDavidson/Week2/Hierarchy.png|Blender hierarchy|width = 300px]]
+### Plan Cleanup
+I also spent some time cleaning up the document that has our ideas and planning in it. At its current state it was just non coherent words and thoughts, which was a great way of quickly capturing our ideas and concepts, but would have been a nightmare later on. I turned it into a readable and professional plan that explained our ideas and some of the work we will be doing towards the project over the next couple of weeks. Some of it can be seen below, but the full plan is available in the documents section of our wiki (Project Plan and Ideas).
+<br><br>
+[[/Images/ClaytonDavidson/Week2/CleanPlan.png|Cleaned up plan document|height = 500px]]
+### More Asset Fixes
+I went back to our robot player realizing that I still haven't set the appropriate scale of our robot. The robot is currently 8m tall but it should realistically be ~2m tall. This is import for two reasons, physics in unity using realistic sizes, and modeling other assets without a uniform scale across the game. The difference in scale can be seen below. Left to right (8m, 2m, 1.77m) (Original, Current, Human average).
+<br><br>
+[[/Images/ClaytonDavidson/Week2/RobotScale.png|Robot size comparison|height = 400px]]
+<br><br>
+I also added a origin at the robot's feet realizing that this would make spawning assets into the world easier knowing the location of the base of all assets. 
+### Wiki
+I decided to put some time into our wiki. A large part of this project is maintainability. Looking ahead to the possibility of new management of this project, I want to put myself in their shoes. I would want comprehensive planning, documentation, workflows, coding practices, commenting, directory structure and file management setup, so that I could just dive in. Today I have added code guidelines to keep the code consistent and project workflows for blender so that asset creation is consistent and every asset is named something meaningful.
+<br><br>
+[[/Images/ClaytonDavidson/Week2/CodeGuidelines.png|Our coding conventions|width = 400px]]
+[[/Images/ClaytonDavidson/Week2/ProjectWorkflows.png|Our project workflows|width = 400px]]
