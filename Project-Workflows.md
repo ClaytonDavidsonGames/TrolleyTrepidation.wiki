@@ -9,7 +9,7 @@ For an animated mesh follow the rules above with the exception that you may have
 Static mesh export settings are default except only select the Mesh option for Object Types. If you have a justified reason to have an empty object (see Animated Mesh guidelines) then select the Empty option as well by shift clicking.
 ### Animated Mesh
 Use the following export settings:
-
+[[/Images/ExportSettings.png|Blender export settings|height = 500px]]
 ## Unity GameObject Creation
 Instructions on where to put new gameobject files
 ## Unity Prefab Creation
