@@ -54,9 +54,9 @@ I went back to our robot player realizing that I still haven't set the appropria
 <br><br>
 [[/Images/ClaytonDavidson/Week2/RobotScale.png|Robot size comparison|height = 400px]]
 <br><br>
-I also added a origin at the robot's feet realizing that this would make spawning assets into the world easier knowing the location of the base of all assets. 
+I also moved the origin to the robot's feet realizing that this would make spawning assets into the world easier knowing the location of the base of all assets. 
 ### Wiki
 I decided to put some time into our wiki. A large part of this project is maintainability. Looking ahead to the possibility of new management of this project, I want to put myself in their shoes. I would want comprehensive planning, documentation, workflows, coding practices, commenting, directory structure and file management setup, so that I could just dive in. Today I have added code guidelines to keep the code consistent and project workflows for blender so that asset creation is consistent and every asset is named something meaningful.
 <br><br>
-[[/Images/ClaytonDavidson/Week2/CodeGuidelines.png|Our coding conventions|width = 400px]]
-[[/Images/ClaytonDavidson/Week2/ProjectWorkflows.png|Our project workflows|width = 400px]]
+[[/Images/ClaytonDavidson/Week2/CodeGuidelines.png|Our coding conventions|width = 500px]]
+[[/Images/ClaytonDavidson/Week2/ProjectWorkflows.png|Our project workflows|width = 500px]]
