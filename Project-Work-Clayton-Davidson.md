@@ -60,3 +60,7 @@ I decided to put some time into our wiki. A large part of this project is mainta
 <br><br>
 [[/Images/ClaytonDavidson/Week2/CodeGuidelines.png|Our coding conventions|width = 420px]]
 [[/Images/ClaytonDavidson/Week2/ProjectWorkflows.png|Our project workflows|width = 420px]]
+### Issues
+The only issue that I encountered this week was that I didn't know how to animate or rig our character. This prevented me from making any progress on animation this week.
+### Next Week
+Next week I will commit to learning how to rig my character with an inverse kinematic skeleton. After rigging I will also learn how to animate our character and have him completely animated, and setup, ready for import into Unity by the end of the week.
