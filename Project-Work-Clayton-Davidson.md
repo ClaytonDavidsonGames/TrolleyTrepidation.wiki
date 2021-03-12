@@ -68,59 +68,59 @@ Next week I will commit to learning how to rig my character with an inverse kine
 ### Animation
 Today I rigged a skeleton armature for our robot player character. After rigging this skeleton, I learnt about inverse kinematic skeletons which allow me to move entire legs and arms using a target point. This makes animation much easier because you don't have to rotate individual bones.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/InverseKinematicSkeleton.png|Inverse kinematic skeleton|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/InverseKinematicSkeleton.png|Inverse kinematic skeleton|width = 450px]]
 <br><br>
 After rigging the skeleton I spent the day creating four different animations for our character. The player would start in an idle state where the robot is just standing and shifting its weight slightly. Then the player presses the forward key and the robot pushes off of one foot. After push off the player starts skating on alternating legs. Then if the player lets off the forward key the robot coasts to a stop.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/IdleAnimation.png|Robot idle|width = 300px]]
-[[/Images/ClaytonDavidson/Week3/PushOffAnimation.png|Robot push off|width = 300px]]
-[[/Images/ClaytonDavidson/Week3/SkatingAnimation.png|Robot skating|width = 300px]]
-[[/Images/ClaytonDavidson/Week3/CoastingAnimation.png|Robot coasting|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/IdleAnimation.png|Robot idle|width = 600px]]
+[[/Images/ClaytonDavidson/Week3/PushOffAnimation.png|Robot push off|width = 600px]]
+[[/Images/ClaytonDavidson/Week3/SkatingAnimation.png|Robot skating|width = 600px]]
+[[/Images/ClaytonDavidson/Week3/CoastingAnimation.png|Robot coasting|width = 600px]]
 ### Project Management
 I spent some time today setting up a project and some issues in the repo so that we can show what we are working on currently. This helps us to prevent work overlap and shows that the other person is making progress toward something this week. I also added some branches, like one dedicated specifically to 3D asset creation.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/GithubProject.png|Github project|width = 300px]]
-[[/Images/ClaytonDavidson/Week3/GithubIssues.png|Github issues|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/GithubProject.png|Github project|width = 700px]]
+[[/Images/ClaytonDavidson/Week3/GithubIssues.png|Github issues|width = 600px]]
 ### Unity Robot Setup
 After setting up stuff in the repo, I imported our robot asset into unity. I setup an animation state machine for the robot allowing him to transition between his four animations. 
 <br><br>
-[[/Images/ClaytonDavidson/Week3/AnimationStateMachine.png|Animation state machine|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/AnimationStateMachine.png|Animation state machine|width = 600px]]
 <br><br>
 I also gave him wheel colliders so that he can move around the world. I had to give him six wheel colliders to make it work because with two colliders he just falls over. The back colliders are training wheels for balance (frictionless and motionless). The middle colliders are the motors which drive the movement of the robot and the front colliders are steering wheels.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/WheelColliders.png|Robot with colliders|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/WheelColliders.png|Robot with colliders|width = 450px]]
 <br><br>
 After setting the main things up, I programmed transitions into the animation state machine and incorporated them into the player controller script. This makes it so that the player can only transition between animations if certain conditions are met, mostly whether or not the forward arrow is pressed.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/Transitions.png|Animation state transitions|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/Transitions.png|Animation state transitions|width = 600px]]
 ### Tweaking Lighting
 Today I tried to improve the lighting of our game. I figured out how to increase the indirect lighting to make the shadows not so dark. I also learnt that to apply indirect lighting to the dynamic objects in the scene you have to use light probes. I will consider doing this later on when we have a scene set up.
 ### Changing Robot Physics System
 Blake and I decided that the wheel colliders didn't give our game the right feel, and the player was simply to difficult to control. There was also this really annoying jittery movement when the player wasn't moving. I started redoing all of the physics for the robot. I ended up deciding to remove the wheel colliders all together. The player will use regular colliders and have translation applied directly to the rigidbody. This makes movement much smoother and more simple. The new collider layout can be seen below.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/RobotColliders.png|New collider layout|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/RobotColliders.png|New collider layout|width = 450px]]
 <br><br>
 To make the robot accelerate I used the code below. It makes the robot accelerate to max speed, and if the player stops accelerating the robot will eventually coast to a stop with fake friction.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/RobotSpeedSystem.png|Code for robot movement|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/RobotSpeedSystem.png|Code for robot movement|width = 500px]]
 <br><br>
 Because we were no longer using the wheel collider, we had to make the robot loose speed on collisions manually. To do that I made use of the built in collider detection.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/CollisionsP1.png|Code for collisions|width = 300px]]
-[[/Images/ClaytonDavidson/Week3/CollisionsP2.png|Code for collisions|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/CollisionsP1.png|Code for collisions|width = 500px]]
+[[/Images/ClaytonDavidson/Week3/CollisionsP2.png|Code for collisions|width = 500px]]
 <br><br>
 The only issue I discovered was if you drove into a wall and stopped moving the player would get stuck in the skating animation. This was caused by a missing transition, because I assumed that the speed lost would be gradual, not instant.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/Transition.png|New animation state transition|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/Transition.png|New animation state transition|width = 600px]]
 ### Physics Test
 Today I tested the cone asset with the physics that I had programmed to make sure that it works. I was glad to see that the player can interact and knock over cones. After checking this I made some prefabs of completed assets so that their settings won't get lost and so they can be easily recreated.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/Cones.png|Player knocking over cones|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/Cones.png|Player knocking over cones|width = 600px]]
 ### Car Model
 I also started and finished the model for the first car to be added into our carpark. It's a low-poly hatchback based on a car that is similar to Blake's car.
 <br><br>
-[[/Images/ClaytonDavidson/Week3/HatchBackFront.png|Font of hatch back model|width = 300px]]
-[[/Images/ClaytonDavidson/Week3/HatchBackRear.png|Back of hatch back model|width = 300px]]
+[[/Images/ClaytonDavidson/Week3/HatchBackFront.png|Font of hatch back model|width = 450px]]
+[[/Images/ClaytonDavidson/Week3/HatchBackRear.png|Back of hatch back model|width = 450px]]
 ### Issues
 This week my main struggle was to get collisions to work without using wheel colliders. I had to figure out how to stop the player accelerating when they have collided with a wall. This was difficult, but after a lot of experimenting I have a solution that I think is the least buggy and most effective. I think that the player will see it as a normal collision system, not a buggy one. Other than that, everything went smoothly.
 ### Next week
