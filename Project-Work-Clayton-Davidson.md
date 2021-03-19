@@ -125,3 +125,22 @@ I also started and finished the model for the first car to be added into our car
 This week my main struggle was to get collisions to work without using wheel colliders. I had to figure out how to stop the player accelerating when they have collided with a wall. This was difficult, but after a lot of experimenting I have a solution that I think is the least buggy and most effective. I think that the player will see it as a normal collision system, not a buggy one. Other than that, everything went smoothly.
 ### Next week
 I am going to spend most of next week doing asset creation. If we can create a large bank of assets, then in the following weeks we can bring out lots of features and gameplay essential systems. This will be much faster than alternating modelling/programming daily. Hopefully by the end of the week I will have made most of the carpark, cars, and people.
+## Week 4
+### Asset Creation
+Today I was modelling another asset for our game. So I spent the time creating another car for our carpark.
+[[/Images/ClaytonDavidson/Week4/CoupeFront.png|Font of coupe back model|width = 450px]]
+[[/Images/ClaytonDavidson/Week4/CoupeRear.png|Back of coupe back model|width = 450px]]
+### Research
+We discussed what we wanted to achieve next as a group and decided that we wanted to prioritize functionality over asset creation. I spent a large amount of this time researching how unity handles 3D path finding so that I can give our car models the ability to navigate the carpark. 
+[[/Images/ClaytonDavidson/Week4/NavMesh.png|Nav mesh documentation in unity docs|width = 450px]]
+### Asset Creation
+After looking at the documentation for nav meshes, I made a basic car park so I can start trialing path finding with the cars.
+[[/Images/ClaytonDavidson/Week4/Carpark.png|Carpark model|width = 450px]]
+### Improvements
+I spent some time today improving aspects of our game. I recreated the collisions for our player so that they are smooth and are no longer buggy. By doing this our character can now go up steps or lips on the ground like the curb or footpath. This will be important later on. I also tried to make the trolley collection system work better than it currently is. I managed to make some improvements.
+[[/Images/ClaytonDavidson/Week4/SimplifiedCollisions.png|Capsule collision system|width = 450px]]
+[[/Images/ClaytonDavidson/Week4/TrolleyCollection.png|Trolley collection system|width = 450px]]
+### Issues
+When modelling the second car, I accidentally made it have a noticeable amount more polygons than the other car. I fixed this quite easily by using the limited dissolve tool in blender.
+### Next Week
+Next week I want to have a basic path finding system completed. That will be my main focus for the week.
