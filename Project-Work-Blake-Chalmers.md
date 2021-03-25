@@ -25,3 +25,11 @@ I have begun work on the super market exterior model.
 I completed a number of unity tutorials as well as read up on and experimented with wheel colliders, something that will be an essential part of the game.
 
 My next goals are to finish the supermarket exterior design, start work on the trolley physics and how they will interact with the environment around them.
+
+week Three
+
+was working on the super market model, and grabbing trolley. Got some functionality of the trolley working but wasnt happy with where It currently sat
+Week Four
+continued work on trolley grabbing, spent time working on trolley physics interactions, as they had issues with skipping and clipping through obstacles
+week five
+didnt have class monday, broke the project and then started work on tying the trolley grabbing to a key press, goal is to get the trolley to move to in front of the robot
