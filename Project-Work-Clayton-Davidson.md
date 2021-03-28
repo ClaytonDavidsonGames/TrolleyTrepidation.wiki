@@ -152,15 +152,15 @@ Next week I want to have a basic path finding system completed. That will be my 
 ### Path Finding
 This week I spent all of my project time working on and learning about Unity path finding. I learnt about the main navigation system and also about the more recent component based navigation system where you can implement navigation on game objects using script based components. I made all of the obstacles into children of the carpark mesh so that I could generate the navigation mesh on the carpark.
 <br><br>
-[[/Images/ClaytonDavidson/Week5/NavMesh.png|Navigation Surface Mesh|width = 450px]]
+[[/Images/ClaytonDavidson/Week5/NavMesh.png|Navigation Surface Mesh|width = 900px]]
 <br><br>
 After baking the NavMesh, I created a NavAgent to navigate the mesh. This tells the car where it can and can't fit on the nav mesh based on it's size and rules.
 <br><br>
-[[/Images/ClaytonDavidson/Week5/NavAgent.png|Navigation Agent Car|width = 450px]]
+[[/Images/ClaytonDavidson/Week5/NavAgent.png|Navigation Agent Car|width = 500px]]
 <br><br>
 Now that I have a NavMesh and NavAgent, I created a target location for the NavAgent to reach, using a sphere to represent its location. What I will end up doing is creating nodes throughout the carpark for the car to navigate to. This will increase the precision of the car movement and make it move to multiple locations instead of trying to go straight to the end destination.
 <br><br>
-[[/Images/ClaytonDavidson/Week5/Navigation.png|Car Navigation to Sphere Target|width = 450px]]
+[[/Images/ClaytonDavidson/Week5/Navigation.png|Car Navigation to Sphere Target|width = 900px]]
 <br><br>
 ### Issues
 There is one major issue that has come up. None of our blender models have imported correctly into unity. They all have ridiculous amounts of scaling. If at any point we need to scale things programmatically this will be a serious issue. Another issue is Unity's defaults for components added are based on the Unity scale. Say you have a collision box and the Unity scale is 100x, The default shape could be perfect but it's going to be 100x to big in every direction. I figured out how to stop this from happening by setting the apply scalings option to FBX All. I'm going to have to go through and re-export all of the models to fix their scale.
