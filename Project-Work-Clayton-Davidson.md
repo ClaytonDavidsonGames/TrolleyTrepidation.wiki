@@ -128,19 +128,41 @@ I am going to spend most of next week doing asset creation. If we can create a l
 ## Week 4
 ### Asset Creation
 Today I was modelling another asset for our game. So I spent the time creating another car for our carpark.
+<br><br>
 [[/Images/ClaytonDavidson/Week4/CoupeFront.png|Font of coupe back model|width = 450px]]
 [[/Images/ClaytonDavidson/Week4/CoupeRear.png|Back of coupe back model|width = 450px]]
 ### Research
 We discussed what we wanted to achieve next as a group and decided that we wanted to prioritize functionality over asset creation. I spent a large amount of this time researching how unity handles 3D path finding so that I can give our car models the ability to navigate the carpark. 
-[[/Images/ClaytonDavidson/Week4/NavMesh.png|Nav mesh documentation in unity docs|width = 450px]]
+<br><br>
+[[/Images/ClaytonDavidson/Week4/NavMesh.png|Nav mesh documentation in unity docs|width = 550px]]
 ### Asset Creation
 After looking at the documentation for nav meshes, I made a basic car park so I can start trialing path finding with the cars.
+<br><br>
 [[/Images/ClaytonDavidson/Week4/Carpark.png|Carpark model|width = 450px]]
 ### Improvements
 I spent some time today improving aspects of our game. I recreated the collisions for our player so that they are smooth and are no longer buggy. By doing this our character can now go up steps or lips on the ground like the curb or footpath. This will be important later on. I also tried to make the trolley collection system work better than it currently is. I managed to make some improvements.
+<br><br>
 [[/Images/ClaytonDavidson/Week4/SimplifiedCollisions.png|Capsule collision system|width = 450px]]
 [[/Images/ClaytonDavidson/Week4/TrolleyCollection.png|Trolley collection system|width = 450px]]
 ### Issues
 When modelling the second car, I accidentally made it have a noticeable amount more polygons than the other car. I fixed this quite easily by using the limited dissolve tool in blender.
 ### Next Week
 Next week I want to have a basic path finding system completed. That will be my main focus for the week.
+## Week 5
+### Path Finding
+This week I spent all of my project time working on and learning about Unity path finding. I learnt about the main navigation system and also about the more recent component based navigation system where you can implement navigation on game objects using script based components. I made all of the obstacles into children of the carpark mesh so that I could generate the navigation mesh on the carpark.
+<br><br>
+[[/Images/ClaytonDavidson/Week5/NavMesh.png|Navigation Surface Mesh|width = 450px]]
+<br><br>
+After baking the NavMesh, I created a NavAgent to navigate the mesh. This tells the car where it can and can't fit on the nav mesh based on it's size and rules.
+<br><br>
+[[/Images/ClaytonDavidson/Week5/NavAgent.png|Navigation Agent Car|width = 450px]]
+<br><br>
+Now that I have a NavMesh and NavAgent, I created a target location for the NavAgent to reach, using a sphere to represent its location. What I will end up doing is creating nodes throughout the carpark for the car to navigate to. This will increase the precision of the car movement and make it move to multiple locations instead of trying to go straight to the end destination.
+<br><br>
+[[/Images/ClaytonDavidson/Week5/Navigation.png|Car Navigation to Sphere Target|width = 450px]]
+<br><br>
+### Issues
+There is one major issue that has come up. None of our blender models have imported correctly into unity. They all have ridiculous amounts of scaling. If at any point we need to scale things programmatically this will be a serious issue. Another issue is Unity's defaults for components added are based on the Unity scale. Say you have a collision box and the Unity scale is 100x, The default shape could be perfect but it's going to be 100x to big in every direction. I figured out how to stop this from happening by setting the apply scalings option to FBX All. I'm going to have to go through and re-export all of the models to fix their scale.
+### Next Week
+Next week I am going to use what I have created as a part of a more complicated navigation system. I will place nodes in the carpark and the cars will traverse the nodes by targeting the closest node. My goal is to create a believable car movement that doesn't look like the cars are sliding around.
