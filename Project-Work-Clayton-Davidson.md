@@ -192,3 +192,6 @@ I spent the rest of my time this week making the cars navigate through a path of
 The only issue I've come across this week was I accidentally made the carparks too small. At the start of next week, I'll just need to quickly make them bigger.
 ### Next week
 Next week I want to help Blake work on the main trolley collection game mechanics for our game. After some discussion we have decided to implement a snake type gameplay where the player is a chain that gets longer and longer. So hopefully by the end of next week we will have an implementation of this.
+## Week 8
+### Large Scale Re-Write
+This week we decided to re-write the code for our physics objects, (the player and the cars), because of all the physics issues we have been running into. We are making our game mechanics more like the game of snake. I have re-written the player movement to be four directional and moved the camera to above the player, locking onto the player's position. After finishing the player I moved on to re-writing the cars. I have taught my self how to use coroutines and will use those for the step by step process of parking and unparking the cars in our carpark. I am also abandoning the navmesh Unity components and just programming the path finding myself. I have got the cars to reverse and pull out of the car parks, now I just need to program the path finding.
