@@ -195,3 +195,21 @@ Next week I want to help Blake work on the main trolley collection game mechanic
 ## Week 8
 ### Large Scale Re-Write
 This week we decided to re-write the code for our physics objects, (the player and the cars), because of all the physics issues we have been running into. We are making our game mechanics more like the game of snake. I have re-written the player movement to be four directional and moved the camera to above the player, locking onto the player's position. After finishing the player I moved on to re-writing the cars. I have taught my self how to use coroutines and will use those for the step by step process of parking and unparking the cars in our carpark. I am also abandoning the navmesh Unity components and just programming the path finding myself. I have got the cars to reverse and pull out of the car parks, now I just need to program the path finding.
+## Week 9
+### Car spawner
+I finished rewriting the code for our vehicles using coroutines instead of the nav mesh. This means that the player cannot interfere with the cars as much. It also resolved a lot of physics related bugs. After completing the rewrite of the movement code, I wrote code to implement a car spawner that randomly fills carparks, and tells cars to leave the carpark at random intervals. When the car reaches the exit they immediately despawn. Later on we can polish the despawning to make it less noticeable for the player.
+<br><br>
+[[/Images/ClaytonDavidson/Week9/CarSpawner.png|Carpark with spawned cars in parks|width = 300px]]
+## Week 10
+### Car giveway system
+At the moment our cars where smashing into each other when their paths intersected. I needed to implement some sort of give-way system to reduce the amount of crashes. I gave each car a three part give-way system. When reversing the car will check directly behind it for traffic, if it detects a car it gives-way.
+<br><br>
+[[/Images/ClaytonDavidson/Week10/ReverseGiveway.png|Car reversing with giveway check|width = 300px]]
+<br><br>
+After the car has left the park, the car sends out a burst of rays to find a node on the path it can reach without crashing into parked cars.
+<br><br>
+[[/Images/ClaytonDavidson/Week10/FindPathGiveway.png|Car finding path node with giveway check|width = 300px]]
+<br><br>
+The car then follows the path using two rays to detect other moving cars. One directly ahead to check if the path is blocked, and one on a angle to the left, to check for cars leaving parks and traffic at intersections.
+<br><br>
+[[/Images/ClaytonDavidson/Week10/MoveGiveway.png|Car moving with giveway check|width = 300px]]
