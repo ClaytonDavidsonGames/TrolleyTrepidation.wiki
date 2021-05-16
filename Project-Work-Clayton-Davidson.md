@@ -199,17 +199,25 @@ This week we decided to re-write the code for our physics objects, (the player a
 ### Car spawner
 I finished rewriting the code for our vehicles using coroutines instead of the nav mesh. This means that the player cannot interfere with the cars as much. It also resolved a lot of physics related bugs. After completing the rewrite of the movement code, I wrote code to implement a car spawner that randomly fills carparks, and tells cars to leave the carpark at random intervals. When the car reaches the exit they immediately despawn. Later on we can polish the despawning to make it less noticeable for the player.
 <br><br>
-[[/Images/ClaytonDavidson/Week9/CarSpawner.png|Carpark with spawned cars in parks|width = 300px]]
+[[/Images/ClaytonDavidson/Week9/CarSpawner.png|Carpark with spawned cars in parks|height = 300px]]
+### Issues
+I had some difficulties using the coroutines at first, but after some practice using them in my projects I was able to fix the issues in this project.
+### Next Week
+Next week I want to give the cars a form of giveway so that they don't crash into each other as much. At the moment there are cars that will try and drive through an entire section of parked cars. Because of this the car park gets very messy very quickly.
 ## Week 10
 ### Car giveway system
 At the moment our cars where smashing into each other when their paths intersected. I needed to implement some sort of give-way system to reduce the amount of crashes. I gave each car a three part give-way system. When reversing the car will check directly behind it for traffic, if it detects a car it gives-way.
 <br><br>
-[[/Images/ClaytonDavidson/Week10/ReverseGiveway.png|Car reversing with giveway check|width = 300px]]
+[[/Images/ClaytonDavidson/Week10/ReverseGiveway.png|Car reversing with giveway check|height = 300px]]
 <br><br>
 After the car has left the park, the car sends out a burst of rays to find a node on the path it can reach without crashing into parked cars.
 <br><br>
-[[/Images/ClaytonDavidson/Week10/FindPathGiveway.png|Car finding path node with giveway check|width = 300px]]
+[[/Images/ClaytonDavidson/Week10/FindPathGiveway.png|Car finding path node with giveway check|height = 300px]]
 <br><br>
 The car then follows the path using two rays to detect other moving cars. One directly ahead to check if the path is blocked, and one on a angle to the left, to check for cars leaving parks and traffic at intersections.
 <br><br>
-[[/Images/ClaytonDavidson/Week10/MoveGiveway.png|Car moving with giveway check|width = 300px]]
+[[/Images/ClaytonDavidson/Week10/MoveGiveway.png|Car moving with giveway check|height = 300px]]
+### Issues
+The only issue I had trying to get the giveway system to work was that I have never used raycasts in Unity before. After a quick look at the docs and some forums, I was able to figure it out.
+### Next Week
+Although the cars aren't quite finished, (the cars have difficulty parking in the parks), I want to start working on something else. I have been working on the car system for a large number of weeks and I don't think that I can make any more progress on them at the moment. Car parking is a very difficult problem to solve because the position of the car at the time of parking is often not where you expect. This means you have to program a parking system without being able to guarantee the cars location. Blake and I will discuss what I will be working on next, at our next class.
