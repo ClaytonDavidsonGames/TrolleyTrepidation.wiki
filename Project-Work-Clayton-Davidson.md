@@ -225,8 +225,8 @@ Although the cars aren't quite finished, (the cars have difficulty parking in th
 ### UI
 This week I have been creating and implementing sprites for our game UI. I created several icons for the UI that help make it more interesting and explain what the values are on the screen. The top left has a counter that displays the percentage of trolleys that the store has left based on how many trolley icons are displayed. Below the counter is a display of the player's current score, which is a value of cash they have earnt. Below that is the amount of trolleys the player is currently pushing. In the middle of the top of the screen is the time of day/night. To the right of that is the time the player's shift ends indicated by a punch card. The UI for day and night can be seen below.
 <br><br>
-[[/Images/ClaytonDavidson/Week11/UIDay.png|UI during the day|width = 800px]]
-[[/Images/ClaytonDavidson/Week11/UINight.png|UI during the night|width = 800px]]
+[[/Images/ClaytonDavidson/Week11/UIDay.png|UI during the day|width = 1200px]]
+[[/Images/ClaytonDavidson/Week11/UINight.png|UI during the night|width = 1200px]]
 ### Issues
 I had no issues this week.
 ### Next Week
