@@ -221,3 +221,13 @@ The car then follows the path using two rays to detect other moving cars. One di
 The only issue I had trying to get the giveway system to work was that I have never used raycasts in Unity before. After a quick look at the docs and some forums, I was able to figure it out.
 ### Next Week
 Although the cars aren't quite finished, (the cars have difficulty parking in the parks), I want to start working on something else. I have been working on the car system for a large number of weeks and I don't think that I can make any more progress on them at the moment. Car parking is a very difficult problem to solve because the position of the car at the time of parking is often not where you expect. This means you have to program a parking system without being able to guarantee the cars location. Blake and I will discuss what I will be working on next, at our next class.
+## Week 11
+### UI
+This week I have been creating and implementing sprites for our game UI. I created several icons for the UI that help make it more interesting and explain what the values are on the screen. The top left has a counter that displays the percentage of trolleys that the store has left based on how many trolley icons are displayed. Below the counter is a display of the player's current score, which is a value of cash they have earnt. Below that is the amount of trolleys the player is currently pushing. In the middle of the top of the screen is the time of day/night. To the right of that is the time the player's shift ends indicated by a punch card. The UI for day and night can be seen below.
+<br><br>
+[[/Images/ClaytonDavidson/Week11/UIDay.png|UI during the day|height = 300px]]
+[[/Images/ClaytonDavidson/Week11/UINight.png|UI during the night|height = 300px]]
+### Issues
+I had no issues this week.
+### Next Week
+Next week I will implement a script that modifies the UI giving it functionality. I also want to start setting up the scene and the lighting for our carpark.
