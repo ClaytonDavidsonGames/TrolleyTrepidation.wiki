@@ -10,7 +10,7 @@ Since the game was going to be based on my idea, I started writing an initial dr
 
 As I have only lightly experimented with 3D game engines before, I had some lacking basic skills in order to be able to make a game in unity. Because of this, I dedicated most of my time this week to going through a number of unity tutorials ranging from very beginner tutorials covering basic camera manipulation, placing scripts and objects in the game scene, to some more specific tutorials and experimenting with making a car move as locomotion will be an important game mechanic in "Trolley Trepidation".
 
-Week Two
+# Week Two
 
 This week I continued the unity tutorials I had been working on as well as researching into wheel colliders, a unity object that will be important to our game as it enables things like drifting and controlling wheels.
 
