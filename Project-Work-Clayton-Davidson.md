@@ -234,9 +234,11 @@ Next week I will implement a script that modifies the UI giving it functionality
 ## Week 12
 ### Level setup
 This week, instead of working on a script to interact with the UI, I decided that I should set up the main game scene instead. There's no point doing the UI script now because the main core game elements are not quite finished. I spent the week tweaking the car park texture, removing unneeded park nodes, placing light prefabs and trolley return area prefabs. I also created a store model with a little bay that can be used for returning trollies.
+<br><br>
 [[/Images/ClaytonDavidson/Week12/CarParkSetup.png|Main Scene layout|width = 1200px]]
 ### Car Spawns
 To fix the issue of the cars not parking correctly, I decided that it would be easier if we just make cars spawn in the player's blind spot so that they line up perfectly with their allocated parking space. I talked to my team mate about this decision and we came to the conclusion that because the game is top down and the main focus of the game is not the cars. The player will most-likely not notice cars popping into the carpark.
+<br><br>
 [[/Images/ClaytonDavidson/Week12/CarSpawn.png|Car spawn into car park|width = 1200px]]
 ### Issues
 To solve the issue of determining what is within sight of the player (for car spawning), I just used a constant distance that places the objects outside the FOV. This was my only issue this week.
@@ -245,7 +247,8 @@ Next week I am most likely going to be helping implement core game mechanics, UI
 ## Week 13
 ### Day and Night Cycle
 This week I have been working on a day and night cycle that will allow us to change the time of day during gameplay. I have setup two different light sources, one for the sun and one for the moon. All I need to do now is tweak the lighting so that the player has more visibility at night time.
-[[/Images/ClaytonDavidson/Week13/DayNightCycle.png|Day and night cycle|width = 1200px]]
+<br><br>
+[[/Images/ClaytonDavidson/Week13/DayNightCycle.png|Day and night cycle|width = 1800px]]
 ### Issues
 The main issue that is still unresolved is the lighting gets too dark at nighttime. To fix this I want to learn about lighting nodes that store a sample of baked light rays and project an estimated light ray onto nearby dynamic objects. I don't think that this will provide enough ambient lighting however, so I will also be learning how to improve scene lighting and general appearance using the post processing stack.
 ### Next Week
