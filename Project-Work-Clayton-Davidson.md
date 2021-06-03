@@ -242,3 +242,11 @@ To fix the issue of the cars not parking correctly, I decided that it would be e
 To solve the issue of determining what is within sight of the player (for car spawning), I just used a constant distance that places the objects outside the FOV. This was my only issue this week.
 ### Next Week
 Next week I am most likely going to be helping implement core game mechanics, UI integration and day/night cycles.
+## Week 13
+### Day and Night Cycle
+This week I have been working on a day and night cycle that will allow us to change the time of day during gameplay. I have setup two different light sources, one for the sun and one for the moon. All I need to do now is tweak the lighting so that the player has more visibility at night time.
+[[/Images/ClaytonDavidson/Week13/DayNightCycle.png|Day and night cycle|width = 1200px]]
+### Issues
+The main issue that is still unresolved is the lighting gets too dark at nighttime. To fix this I want to learn about lighting nodes that store a sample of baked light rays and project an estimated light ray onto nearby dynamic objects. I don't think that this will provide enough ambient lighting however, so I will also be learning how to improve scene lighting and general appearance using the post processing stack.
+### Next Week
+Next week I want to implement lighting nodes, post processing and connect the day and night cycle to the clock on the UI.
